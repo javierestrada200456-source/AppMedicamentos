@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "594477396340",
+    "project_id": "appmedicamentos-dbe21",
+    "storage_bucket": "appmedicamentos-dbe21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594477396340:android:f062bd75ea893ddfaa3c21",
+        "android_client_info": {
+          "package_name": "com.javierestrada.appmedicamentos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "594477396340-8hca10og5pn2un9ak0mrfd8ecdcl8kia.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.javierestrada.appmedicamentos",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "594477396340-okm828f8600tgtsfn6o4ae3mk7132ipn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.javierestrada.appmedicamentos",
+            "certificate_hash": "b535cb7a8dfd4c8e9d0c9fbce84dc82003fcbea5"
+          }
+        },
+        {
+          "client_id": "594477396340-v6koflnp64b7l2o8sppst0cd493b45k3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQnqtQ5QwahQ8gKrvNbfmK_InvYGKhN48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "594477396340-v6koflnp64b7l2o8sppst0cd493b45k3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
